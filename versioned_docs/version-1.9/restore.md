@@ -9,7 +9,7 @@ title: ''
 
 # Restore
 
-Follow this guide to restore an Elemental configuration from a backup with Rancher.
+Follow this guide to restore an Elemental configuration from a backup with Rancher Community.
 
 ## Prepare rancher-backup operator and backup files for restoring
 

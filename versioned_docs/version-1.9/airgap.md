@@ -10,7 +10,8 @@ title: ''
 ## Install Elemental in an Air-Gapped Environment
 
 ### Assumptions
-A Rancher air-gapped installation should be already configured as per the [official Rancher documentation](https://ranchermanager.docs.rancher.com/pages-for-subheaders/air-gapped-helm-cli-install).
+
+A Rancher Community air-gapped installation should be already configured as per the [Rancher Community documentation](https://ranchermanager.docs.rancher.com/pages-for-subheaders/air-gapped-helm-cli-install).
 In particular, a private registry should be available in the air-gapped infrastructure.
 
 ### Overview

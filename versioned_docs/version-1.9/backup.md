@@ -9,8 +9,8 @@ title: ''
 
 # Backup
 
-Since Elemental runs as part of Rancher, the Elemental resources are bundled in the Rancher backup.  
-For more details about Rancher backups, restore, and disaster recovery options, please follow the official [Rancher documentation](https://ranchermanager.docs.rancher.com/pages-for-subheaders/backup-restore-configuration).
+Since Elemental runs as part of Rancher Community, the Elemental resources are bundled in the Rancher backup.  
+For more details about Rancher backups, restore, and disaster recovery options, please follow the [Rancher Community documentation](https://ranchermanager.docs.rancher.com/pages-for-subheaders/backup-restore-configuration).
 
 ## Install rancher-backup operator for Rancher
 

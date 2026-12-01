@@ -66,10 +66,9 @@ helm upgrade --install -n cattle-elemental-system --create-namespace \
 
 ## Known issues
 
-### Rancher compatibility
+### Rancher Community compatibility
 
-Since version v1.9.x Elemental Operator must be paired with Rancher v2.14 or superior. Kubernetes provisioning
-is not functional otherwise, MachineInventory resorces do not succeed when attempting to join an Elemental cluster.
+Since version v1.9.x Elemental Operator must be paired with Rancher Community v2.14 or later. Kubernetes provisioning is not functional otherwise, MachineInventory resources do not succeed when attempting to join an Elemental cluster.
 
 ### Selinux in permissive mode
 

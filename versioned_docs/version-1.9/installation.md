@@ -19,7 +19,7 @@ read about the interaction of the components.
 
 The installation configuration is mostly applied and set as part of the registration process.
 The registration process is done by the `elemental-register` (the <Vars name="elemental_operator_name" /> client part)
-who is the responsible to register nodes in a Rancher management cluster and fetch the installation configuration.
+who is the responsible to register nodes in a Rancher Community cluster and fetch the installation configuration.
 
 Please refer to the [Quick Start](quickstart-cli.md) guide for simple step by step deployment instructions.
 
@@ -27,9 +27,9 @@ Please refer to the [Quick Start](quickstart-cli.md) guide for simple step by st
 
 The <Vars name="elemental_operator_name" /> is responsible for managing the Elemental versions and
 maintaining a machine inventory to assist with edge or bare metal installations. <Vars name="elemental_operator_name" />
-requires a cluster including the Rancher Manager and it can be installed with a helm chart.
+requires a cluster including the Rancher Community and it can be installed with a Helm chart.
 
-See <Vars name="elemental_operator_name" /> [helm chart reference](elementaloperatorchart-reference.md) for install,
+See <Vars name="elemental_operator_name" /> [Helm chart reference](elementaloperatorchart-reference.md) for install,
 uninstall, upgrade and configuration details.
 
 ## Prepare Kubernetes Resources

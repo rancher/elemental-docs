@@ -18,7 +18,7 @@ import Selector from "!!raw-loader!@site/examples/quickstart/selector.yaml"
 The following instructions need Rancher 2.9.x at least.  
 :::
 
-This quickstart will show you how to deploy the Elemental plugin and operator into an existing Rancher Manager instance.
+This quickstart will show you how to deploy the Elemental plugin and operator into an existing Rancher Community instance.
 
 Once installed, you'll be able to provision a new Elemental cluster based on RKE2 or K3s.
 

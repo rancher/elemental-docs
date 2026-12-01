@@ -7,9 +7,9 @@ title: ''
   <link rel="canonical" href="https://elemental.docs.rancher.com/troubleshooting-rancher-upgrades"/>
 </head>
 
-# Troubleshooting Rancher upgrades
+# Troubleshooting Rancher Community upgrades
 
-:::warning warning
+:::warning
 Upgrading to Rancher v2.7.2 will fail if Elemental clusters are defined. The rancher pod gets stuck in a crash loop (see https://github.com/rancher/rancher/issues/41145).
 :::
 
@@ -27,4 +27,4 @@ EOF
 
 ```
 
-The crash loop will stop and Rancher upgrade will complete successfully.
+The crash loop will stop, and the Rancher upgrade will complete successfully.

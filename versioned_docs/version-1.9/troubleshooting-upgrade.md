@@ -11,7 +11,7 @@ title: ''
 
 For a high level overview of the upgrade lifecycle and components, please refer to the [related document](./upgrade-lifecycle).  
 
-## Rancher side
+## Rancher Community side
 
 In this example we upgraded the cluster nodes with the following ManagedOSImage definition:
 
@@ -81,7 +81,7 @@ spec:
 ## Elemental Cluster side
 
 Any Elemental node correctly registered and part of the target cluster will fetch the bundle and start applying it.  
-This operation is performed by the Rancher's `system-upgrade-controller` running on the Elemental Cluster.  
+This operation is performed by the Rancher Community's `system-upgrade-controller` running on the Elemental Cluster.  
 To monitor the correct operation of this controller, you can read its logs:
 
 ```shell showLineNumbers

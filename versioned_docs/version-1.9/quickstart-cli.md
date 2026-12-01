@@ -17,8 +17,7 @@ import SeedImage from "!!raw-loader!@site/examples/quickstart/seedimage.yaml"
 
 # Elemental the command line way
 
-Follow this guide to have an auto-deployed cluster via rke2/k3s and managed by Rancher 
-with the only help of an Elemental ISO.
+Follow this guide to have an auto-deployed cluster via RKE2/K3s and managed by Rancher Community with the help of an Elemental ISO.
 
 <Prereqs />
 
@@ -50,7 +49,7 @@ As you can see this is a very simple selector that looks for `MachineInventory`s
 
 As you can see the `machineConfigRef` is of kind `MachineInventorySelectorTemplate` with the name `fire-machine-selector`: it matches the selector we created.
 
-You can get more information about cluster options like [`machineGlobalConfig`](https://ranchermanager.docs.rancher.com/reference-guides/cluster-configuration/rancher-server-configuration/rke2-cluster-configuration#machineglobalconfig) or [`machineSelectorConfig`](https://ranchermanager.docs.rancher.com/reference-guides/cluster-configuration/rancher-server-configuration/rke2-cluster-configuration#machineselectorconfig) directly in the [Rancher Manager documentation](https://ranchermanager.docs.rancher.com).
+You can get more information about cluster options like [`machineGlobalConfig`](https://ranchermanager.docs.rancher.com/reference-guides/cluster-configuration/rancher-server-configuration/rke2-cluster-configuration#machineglobalconfig) or [`machineSelectorConfig`](https://ranchermanager.docs.rancher.com/reference-guides/cluster-configuration/rancher-server-configuration/rke2-cluster-configuration#machineselectorconfig) directly in the [Rancher Community documentation](https://ranchermanager.docs.rancher.com).
 
 <Tabs>
 <TabItem value="normalRegistration" label="Registration" default>

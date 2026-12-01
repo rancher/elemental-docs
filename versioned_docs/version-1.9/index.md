@@ -28,7 +28,7 @@ Elemental is a software stack enabling centralized, full cloud-native OS managem
 The Elemental Stack consists of a handful of packages on top of SLE Micro:
 
 - **elemental-toolkit** - Includes a set of OS utilities to enable OS management via containers. Includes dracut modules, bootloader configuration, cloud-init style configuration services, etc.
-- **elemental-operator** - Connects to Rancher Manager and handles MachineRegistration and MachineInventory CRDs.
+- **elemental-operator** - Connects to Rancher Community and handles MachineRegistration and MachineInventory CRDs.
 - **elemental-register** - Registers machines via machineRegistrations and installs them via elemental-cli.
 - **elemental-cli** - Installs any elemental-toolkit based derivative. Basically an installer based on our A/B install and upgrade system.
 - **rancher-system-agent** - Runs on the installed system and gets instructions ("Plans") from Rancher Manager what to install and run on the system.
@@ -39,7 +39,7 @@ The <Vars link="elemental_operator_url" name="elemental_operator_name" /> and th
 
 ### Elemental on x86-64 hardware
 
-Elemental is production ready and fully supported on x86-64 starting with Rancher v2.7.0.
+Elemental is production ready and fully supported on x86-64 starting with Rancher Community v2.7.0.
 
 ### Elemental on ARM hardware
 
@@ -53,7 +53,7 @@ Elemental is currently targeting 'edge' scenarios and does therefore not support
 
 Get an Elemental Cluster up and running with your preferred method
 
-* With Rancher manager [Elemental plugin](quickstart-ui)
+* With Rancher Community [Elemental plugin](quickstart-ui)
 * With the [Elemental CLI](quickstart-cli)
 
 :::note What's next?

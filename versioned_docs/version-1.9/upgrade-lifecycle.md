@@ -30,7 +30,7 @@ In this context the System Upgrade Controller orchestrates the application of `u
 
 ## Versioning and components lifecycle
 
-The [Fleet](https://fleet.rancher.io/) and [System Upgrade Controller](https://github.com/rancher/system-upgrade-controller) versions are controlled by Rancher.  
+The [Fleet](https://fleet.rancher.io/) and [System Upgrade Controller](https://github.com/rancher/system-upgrade-controller) versions are controlled by Rancher Community.  
 
 On the Rancher cluster, you can run:  
 

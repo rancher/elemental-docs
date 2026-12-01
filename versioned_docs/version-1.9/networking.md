@@ -26,7 +26,7 @@ The [MachineRegistration](machineregistration-reference) supports Declarative Ne
 
 - A DHCP server is still required for the first boot registration and reset of machines. For this reason Lease Time can be kept minimal, as for the entire lifecycle of the machine, the IPAM driven IP Addresses will be used.  
 
-- An IPAM Provider of your choice is installed on the Rancher management cluster.  
+- An IPAM Provider of your choice is installed on the Rancher Community cluster.  
   For example the [InCluster IPAM Provider](https://github.com/kubernetes-sigs/cluster-api-ipam-provider-in-cluster).
 
 - [NetworkManager](https://networkmanager.dev) needs to be installed on OS images and it can be directly configured using the `nmconnections` network [configurator](#configurators).  

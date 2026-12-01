@@ -10,7 +10,7 @@ title: ''
 ## Valid Versions
 
 The list of valid versions for the `kubernetesVersion` field can be determined
-from the Rancher metadata using the following commands.
+from the Rancher Community metadata using the following commands.
 
 __k3s:__
 ```bash showLineNumbers

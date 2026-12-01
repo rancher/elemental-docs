@@ -16,7 +16,7 @@ import ClusterProxy from "!!raw-loader!@site/examples/proxy/cluster-proxy.yaml"
 In a lot of enterprise environments, servers or VMs running on premises do not have direct Internet access. Instead, the connection to external services is done through a HTTP(S) proxy for security reasons. This tutorial shows you how to set up an Elemental deployment in such an environment.
 
 :::caution important note
-This guide will not cover the Rancher installation behind a proxy. It's a different use case and you can find the detailed documentation [here](https://ranchermanager.docs.rancher.com/pages-for-subheaders/rancher-behind-an-http-proxy).
+This guide will not cover the Rancher Community installation behind a proxy. It's a different use case and you can find the detailed documentation at the [Installing Rancher behind an HTTP Proxy](https://ranchermanager.docs.rancher.com/getting-started/installation-and-upgrade/other-installation-methods/rancher-behind-an-http-proxy/) page.
 :::
 
 :::info info
